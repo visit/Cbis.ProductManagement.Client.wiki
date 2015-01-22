@@ -1,5 +1,5 @@
 * [Home](https://github.com/visit/Cbis.ProductManagement.Client/wiki)
-    * Using the service
+    * [Using the service](https://github.com/visit/Cbis.ProductManagement.Client/wiki/Using-the-service)
     * [References](https://github.com/visit/Cbis.ProductManagement.Client/wiki/References)
     * Information data
     * Templates
