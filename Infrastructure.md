@@ -1,1 +1,3 @@
 # Infrastructure
+
+The service is only available over SSL. The user and password you retrieved from the Citybreak team should be used. The service itself is hosted behind a loadbalancer and you are not guaranteed to end up on the same physical machine. The server wsdl is currently flawed, in the sense that it is communicating http instead of https as protocol. You will need substitute all http references with the correct https if you are generating communication proxies from there. Using this library will simply let you ignore that part.
