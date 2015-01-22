@@ -26,7 +26,7 @@ The Cbis subsystem name is `cbis`. You will be notified of the Cbis reference na
 All methods in the API are considered transaction boundaries. All the information in a method request will either be committed to disk or failed. No partial saves.
 
 ## Information data
-Data goes here.
+See the [Information data](https://github.com/visit/Cbis.ProductManagement.Client/wiki/Information-data) section.
 
 # Infrastructure
 The service is only available over SSL. The user and password you retrieved from the Citybreak team should be used. The service itself is hosted behind a loadbalancer and you are not guaranteed to end up on the same physical machine. 
