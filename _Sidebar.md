@@ -1,4 +1,4 @@
-* [Home](https://github.com/visit/Cbis.ProductManagement.Client/wiki)
+* [Home]()
     * [Using the service](Using-the-service)
     * [References](References)
     * [Information data](Information-data)
