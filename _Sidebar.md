@@ -3,5 +3,5 @@
     * [References](https://github.com/visit/Cbis.ProductManagement.Client/wiki/References)
     * [Information data](https://github.com/visit/Cbis.ProductManagement.Client/wiki/Information-data)
     * [Template](https://github.com/visit/Cbis.ProductManagement.Client/wiki/Template)
-    * Categories
+    * [Categories](Categories)
     * [Infrastructure](https://github.com/visit/Cbis.ProductManagement.Client/wiki/Infrastructure)
